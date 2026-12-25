@@ -1,0 +1,17 @@
+{
+  "name": "imdf-validator",
+  "version": "0.1.0",
+  "description": "Validates IMDF 1.0.0 indoor maps (OGC 20-094) in the browser, in Node and from the command line. No dependencies, no uploads.",
+  "license": "MIT",
+  "author": "Hallar Oy (https://hallar.fi)",
+  "homepage": "https://hallar.fi/tools/imdf-validator",
+  "repository": { "type": "git", "url": "git+https://github.com/gethallar/imdf-validator.git" },
+  "bugs": "https://github.com/gethallar/imdf-validator/issues",
+  "keywords": ["imdf", "indoor-mapping", "indoor-maps", "geojson", "ogc", "gis", "geospatial", "validator", "cli"],
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": { "imdf-validator": "bin/imdf-validator.js" },
+  "files": ["src", "bin", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
